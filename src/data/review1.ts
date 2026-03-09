@@ -206,6 +206,7 @@ export const review1Questions: Question[] = [
     question: "「ひ」を かん字で かくと？",
     choices: ["月", "火", "日", "目"],
     answer: "日",
+    context: "きょうは いい てんきの 【ひ】だ。",
   },
   {
     id: "r1-jp-7",
@@ -216,6 +217,7 @@ export const review1Questions: Question[] = [
     question: "「つき」を かん字で かくと？",
     choices: ["日", "月", "火", "星"],
     answer: "月",
+    context: "よぞらに まるい 【つき】が でた。",
   },
   {
     id: "r1-jp-8",
@@ -223,9 +225,10 @@ export const review1Questions: Question[] = [
     unit: "かん字（1年生）",
     unitOrder: 8,
     type: "choice",
-    question: "「み ず」を かん字で かくと？",
+    question: "「みず」を かん字で かくと？",
     choices: ["氷", "永", "水", "泉"],
     answer: "水",
+    context: "のどが かわいたから 【みず】を のむ。",
   },
   {
     id: "r1-jp-9",
@@ -236,6 +239,7 @@ export const review1Questions: Question[] = [
     question: "「き」を かん字で かくと？",
     choices: ["本", "木", "森", "林"],
     answer: "木",
+    context: "こうえんの 大きな 【き】に のぼった。",
   },
   {
     id: "r1-jp-10",
@@ -246,6 +250,7 @@ export const review1Questions: Question[] = [
     question: "「ひ」の かん字を かきましょう",
     answer: "日",
     hint: "ひ・にち（4かく）",
+    context: "きのうは たのしい 【ひ】だった。",
   },
   {
     id: "r1-jp-11",
@@ -256,6 +261,7 @@ export const review1Questions: Question[] = [
     question: "「つき」の かん字を かきましょう",
     answer: "月",
     hint: "つき・がつ（4かく）",
+    context: "きれいな 【つき】が かがやいている。",
   },
 
   // ===== 国語：ことばのきまり =====

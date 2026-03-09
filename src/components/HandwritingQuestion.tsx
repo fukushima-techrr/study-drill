@@ -39,6 +39,20 @@ export default function HandwritingQuestion({
       {/* 問題文 */}
       <div className="bg-white rounded-3xl shadow-lg p-6 w-full text-center">
         <p className="text-sm text-gray-400 mb-2">もんだい {currentNumber}</p>
+        {/* 例文がある場合は文脈を表示（【】部分を強調） */}
+        {question.context && (
+          <p className="text-xl md:text-2xl text-gray-500 mb-3 leading-relaxed">
+            {question.context.split(/【|】/).map((part, i) =>
+              i % 2 === 1 ? (
+                <span key={i} className="text-purple-500 font-bold border-b-4 border-purple-300 px-1">
+                  {part}
+                </span>
+              ) : (
+                <span key={i}>{part}</span>
+              )
+            )}
+          </p>
+        )}
         <p className="text-2xl md:text-3xl font-bold leading-relaxed">
           {question.question}
         </p>

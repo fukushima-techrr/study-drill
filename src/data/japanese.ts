@@ -77,6 +77,7 @@ export const japaneseQuestions: Question[] = [
     question: "「やま」を かん字で かくと？",
     choices: ["川", "山", "田", "森"],
     answer: "山",
+    context: "たかい 【やま】に のぼった。",
   },
   {
     id: "jp-3-2",
@@ -87,6 +88,7 @@ export const japaneseQuestions: Question[] = [
     question: "「はな」を かん字で かくと？",
     choices: ["草", "花", "華", "木"],
     answer: "花",
+    context: "にわに きれいな 【はな】が さいた。",
   },
   {
     id: "jp-3-3",
@@ -97,6 +99,7 @@ export const japaneseQuestions: Question[] = [
     question: "「かわ」を かん字で かくと？",
     choices: ["山", "海", "川", "池"],
     answer: "川",
+    context: "【かわ】で さかなを つかまえた。",
   },
   // 漢字手書き問題
   {
@@ -108,6 +111,7 @@ export const japaneseQuestions: Question[] = [
     question: "「やま」を かん字で かきましょう",
     answer: "山",
     hint: "やま（3かく）",
+    context: "うしろに おおきな 【やま】が ある。",
   },
   {
     id: "jp-3-5",
@@ -118,6 +122,7 @@ export const japaneseQuestions: Question[] = [
     question: "「かわ」を かん字で かきましょう",
     answer: "川",
     hint: "かわ（3かく）",
+    context: "きれいな 【かわ】が ながれている。",
   },
 
   // ===== 単元4: ことばを つなごう =====
@@ -162,6 +167,7 @@ export const japaneseQuestions: Question[] = [
     question: "「あたらしい」を かん字で かくと？",
     choices: ["古い", "新しい", "早い", "近い"],
     answer: "新しい",
+    context: "【あたらしい】 ノートを つかう。",
   },
   {
     id: "jp-5-2",
@@ -172,6 +178,7 @@ export const japaneseQuestions: Question[] = [
     question: "「とおい」を かん字で かくと？",
     choices: ["近い", "遠い", "長い", "高い"],
     answer: "遠い",
+    context: "おばあちゃんの いえは 【とおい】。",
   },
   {
     id: "jp-5-3",
@@ -182,6 +189,7 @@ export const japaneseQuestions: Question[] = [
     question: "「ちかい」を かん字で かくと？",
     choices: ["近い", "遠い", "短い", "低い"],
     answer: "近い",
+    context: "こうえんは がっこうから 【ちかい】。",
   },
   {
     id: "jp-5-4",
@@ -192,6 +200,7 @@ export const japaneseQuestions: Question[] = [
     question: "「あたらしい」の かん字を かきましょう",
     answer: "新",
     hint: "あたらしい（13かく）",
+    context: "【あたらしい】 ともだちが できた。",
   },
 
   // ===== 単元6: 主語と述語 =====
@@ -236,6 +245,7 @@ export const japaneseQuestions: Question[] = [
     question: "「くに」を かん字で かくと？",
     choices: ["国", "園", "図", "回"],
     answer: "国",
+    context: "にほんは うつくしい 【くに】です。",
   },
   {
     id: "jp-7-2",
@@ -246,6 +256,7 @@ export const japaneseQuestions: Question[] = [
     question: "「かんがえる」を かん字で かくと？",
     choices: ["教える", "考える", "答える", "覚える"],
     answer: "考える",
+    context: "こたえを よく 【かんがえる】。",
   },
   {
     id: "jp-7-3",
@@ -256,6 +267,7 @@ export const japaneseQuestions: Question[] = [
     question: "「くに」の かん字を かきましょう",
     answer: "国",
     hint: "くに（8かく）",
+    context: "いろいろな 【くに】の ことを しらべた。",
   },
 
   // ===== 単元8: ようすを あらわす ことば =====
@@ -300,6 +312,7 @@ export const japaneseQuestions: Question[] = [
     question: "「あさ」を かん字で かくと？",
     choices: ["朝", "昼", "夜", "夕"],
     answer: "朝",
+    context: "【あさ】 はやく おきて さんぽした。",
   },
   {
     id: "jp-9-2",
@@ -310,6 +323,7 @@ export const japaneseQuestions: Question[] = [
     question: "「よる」を かん字で かくと？",
     choices: ["朝", "昼", "夕", "夜"],
     answer: "夜",
+    context: "【よる】に なると ほしが みえる。",
   },
   {
     id: "jp-9-3",
@@ -320,6 +334,7 @@ export const japaneseQuestions: Question[] = [
     question: "「あさ」の かん字を かきましょう",
     answer: "朝",
     hint: "あさ（12かく）",
+    context: "【あさ】ごはんを たべてから 学校に いく。",
   },
 
   // ===== 単元10: にた いみの ことば・はんたいの いみの ことば =====

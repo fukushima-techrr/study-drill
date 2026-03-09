@@ -15,6 +15,7 @@ export interface Question {
   choices?: string[];  // 4択の選択肢（choice型のみ）
   answer: string;      // 正解
   hint?: string;       // ヒント（漢字の読みなど）
+  context?: string;    // 例文（漢字問題の前後の文脈）
 }
 
 // テストの状態
